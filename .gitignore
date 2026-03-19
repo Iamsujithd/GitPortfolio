@@ -1,0 +1,16 @@
+# Global ignores
+.DS_Store
+*.log
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Node/yarn artifacts
+node_modules/
+dist/
+.next/
+
+# Build outputs
+**/target/

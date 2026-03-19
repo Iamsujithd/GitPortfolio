@@ -1,0 +1,25 @@
+server:
+  port: 8080
+
+github:
+  api:
+    graphql-url: https://api.github.com/graphql
+    rest-url: https://api.github.com
+    token: ${GITHUB_TOKEN:}
+
+ai:
+  provider: ${AI_PROVIDER:gemini}
+  api-key: ${AI_API_KEY:}
+  gemini:
+    url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-lite:generateContent
+  openai:
+    url: https://api.openai.com/v1/chat/completions
+    model: gpt-4o
+  groq:
+    url: https://api.groq.com/openai/v1/chat/completions
+    model: llama-3.3-70b-versatile
+
+spring:
+  web:
+    cors:
+      allowed-origins: "*"
