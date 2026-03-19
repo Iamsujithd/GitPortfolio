@@ -1,5 +1,5 @@
 # GitPortfolio 🚀
-
+URL: http://githubportfolio.duckdns.org
 > **Explore any GitHub profile with AI intelligence** — live stats, tech-tag filtering, AI repo summaries, and conversational chat.
 
 [![Java](https://img.shields.io/badge/Java-17-orange)](https://openjdk.org/)
